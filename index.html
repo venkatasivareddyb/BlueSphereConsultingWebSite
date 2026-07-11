@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blue Sphere</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <img src="assets/logo.png" ,alt="" />
+          <h2>Bubble Consulting</h2>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#Projects">Projects</a></li>
+          <li><a href="#Services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">shop</a></li>
+          <li>
+            <a class="dropdown">Pages</a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Pricing</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Team</a></li>
+              <li><a href="#">Testimonals</a></li>
+            </ul>
+          </li>
+        </ul>
+        <button class="contact-btn">Get In Touch</button>
+        <div class="menu-btn">&#9776;</div>
+      </nav>
+    </header>
+    <section id="Home">
+      <div class="home">
+        <div class="box1">
+          <img src="assets/home-img.png" alt="Home Image" />
+        </div>
+        <div class="box2">
+          <img src="assets/logo1.png" alt="Blue Sphere" />
+          <h1>Take Your BUssiness to next Level</h1>
+          <div class="btn-grp">
+            <button>Get Started</button>
+            <button>Contact Us</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr />
+    <section id="Projects">
+      <p>Brand We've Worked With |</p>
+      <img src="/assets/brand1.jpg" alt=" " />
+      <img src="/assets/brand2.png" alt=" " />
+      <img src="/assets/brand3.png" alt=" " />
+      <img src="/assets/brand4.jpg" alt=" " />
+    </section>
+    <hr />
+    <section id="about">
+      <div class="abt">
+        <h2>Welcome To The Ceative Bubble</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea
+        </p>
+        <button>Know About Us</button>
+      </div>
+      <div class="abt-img">
+        <img src="assets/About.png" alt=" " />
+      </div>
+    </section>
+    <section id="Services">
+      <h2>Our Services</h2>
+      <div class="card-container">
+        <div class="card">
+          <img src="assets/pointer1.png" alt=" " />
+          <div class="content">
+            <h4>Brand Strategy</h4>
+            <p>
+              Market research, competitor analysis, brand positioning, target
+              audience personas, and defining the brand voice, mission, and
+              values.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="assets/pointer2.png" alt=" " />
+          <div class="content">
+            <h4>Brand Design</h4>
+            <p>
+              This is the translation of your brand strategy into a tangible
+              visual identity. It ensures that everything your audience sees is
+              cohesive, impactful, and aligned with your strategy.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="assets/pointer1.png" alt=" " />
+          <div class="content">
+            <h4>Digital Experience</h4>
+            <p>
+              User Interface/User Experience (UI/UX) design, website design and
+              development (e.g., WordPress, Webflow, Shopify), mobile app
+              design, and landing page optimization.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="assets/pointer2.png" alt=" " />
+          <div class="content">
+            <h4>Marketing</h4>
+            <p>
+              Copywriting, social media management, SEO (Search Engine
+              Optimization), email marketing campaigns, and video/photography
+              production.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="contact-form">
+        <h2>Contact Us</h2>
+
+        <form method="post" id="contact-form">
+          <h3>Drop your details</h3>
+          <div class="form-row">
+            <select id="country-code">
+              <option>select country</option>
+            </select>
+            <input type="tel" id="phone" placeholder="Phone" />
+          </div>
+          <div class="form-row">
+            <label for="email" class="label-box">&#9993;Email</label>
+            <input type="email" id="email" placeholder="Email" />
+          </div>
+          <div class="message-row">
+            <label for="name">Write Us a Message</label>
+            <textarea id="message" placeholder="Message"></textarea>
+          </div>
+          <button type="submit" id="ctn-btn">Submit</button>
+        </form>
+      </div>
+      <div class="overlay"></div>
+      <div class="success-message">
+        <h2>Form Submitted Successfully!</h2>
+        <button type="button" id="close-btn">Close</button>
+      </div>
+
+      <div class="contact-img">
+        <img src="assets/contact.png" alt=" " />
+      </div>
+    </section>
+    <section id="Team">
+      <h2>The Bubble Team</h2>
+      <div class="team-container">
+        <img src="assets/team1.png" alt=" " />
+        <img src="assets/team2.png" alt=" " />
+        <img src="assets/team3.png" alt=" " />
+      </div>
+    </section>
+    <section id="testimonal">
+      <div class="testimonial-img">
+        <img src="assets/testimonal.png" alt=" " />
+      </div>
+      <div class="testimonial-section">
+        <h2>Testimonials</h2>
+        <button id="prev">&#10094;</button>
+        <div class="slider">
+          <div class="slider-track">
+            <div class="card">
+              <p>"The Creative Bubble transformed our ideas into a beautiful website.Their professionalism and creativity exceeded our expectations."></p>
+              <h3>— John Smith</h3>
+            </div>
+            <div class="card">
+              <p>"Excellent support and outstanding design quality.The team delivered everything on time and with great attention to detail."</p>
+              <h3>— Sarah Johnson</h3>
+            </div>
+            <div class="card">
+              <p>"Our business grew significantly after launching the new website.Highly recommended for anyone looking for professional web development."</p>
+              <h3>— Michael Brown</h3>
+            </div>
+            <div class="card">
+              <p>"The entire experience was smooth from start to finish.Amazing communication and excellent customer service."</p>
+              <h3>— Emily Davis</h3>
+            </div>
+          </div>
+        </div>
+        <button id="next">&#10095;</button>
+      </div>
+  <!--<div class="dots"></div> -->
+    </section>
+    <section id="Blog">
+      <h2>Blog & Articles</h2>
+      <div class="blog-container">
+        <div class="blog-card">
+          <img src="assets/blog1.png" alt=" " />
+          <h3>5 Tips for Effective Branding</h3>
+          <p>
+            Learn how to create a strong brand identity that resonates with
+            your target audience and sets you apart from the competition.
+          </p>
+        </div>
+        <div class="blog-card">
+          <img src="assets/blog2.png" alt=" " />
+          <h3>Design Trends to Watch in 2024</h3>
+          <p>
+            Stay ahead of the curve with the latest design trends that will
+            shape the visual landscape in the coming year.
+          </p>
+        </div>
+        <div class="blog-card">
+          <img src="assets/blog3.png" alt=" " />
+          <h3>Maximizing Your Digital Presence</h3>
+          <p>
+            Discover strategies to enhance your online visibility and engage
+            effectively with your audience across various digital platforms.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="social-connect">
+      <div class="subscription">
+        <img src="assets/logo1.png" alt="">
+        <h4>Subscribe to Our Newsletter</h4>
+        <form id="subscription-form">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+        <p>By subscribing you agree to with our <a href="#">PrivacyPolicy</a> and provide consent to receive updates from our company.</p>
+        <div class="overlay"></div>
+        <div class="subscribe-message">
+          <h2>Subscribed Successfully!</h2>
+          <button type="button" id="close-sub">Close</button>
+        </div>
+      </div>
+      <div class="column">
+        <div class="col1">
+          <h4>Column1</h4>
+          <a href="#">Link 1</a>
+          <a href="#">Link 2</a>
+          <a href="#">Link 3</a>
+          <a href="#">Link 4</a>
+        </div>
+        <div class="col2">
+          <h4>Column2</h4>
+          <a href="#">Link 1</a>
+          <a href="#">Link 2</a>
+          <a href="#">Link 3</a>
+          <a href="#">Link 4</a>
+        </div>
+      </div>
+      <div class="connect">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="assets/fb.png" alt="" />Facebook</a>
+          <a href="#"><img src="assets/insta.png" alt="" />Twitter</a>
+          <a href="#"><img src="assets/twitter.png" alt="" />Instagram</a>
+          <a href="#"><img src="assets/LinkedIn.png" alt="" />LinkedIn</a>
+      </div>
+    </section>
+    <hr>
+    <footer>
+      <div>
+        <p>&#169;2022,All Right Reserved</p>
+      </div>
+      <div class="conditions">
+        <a href="#">PrivacyPolicy</a>
+        <a href="#">Term of Services</a>
+        <a href="#">Cookies Setting</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

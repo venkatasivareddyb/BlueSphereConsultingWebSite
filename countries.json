@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Afghanistan",
+        "dial_code": "+93",
+        "code": "AF"
+    },
+    {
+        "name": "Albania",
+        "dial_code": "+355",
+        "code": "AL"
+    },
+    {
+        "name": "Algeria",
+        "dial_code": "+213",
+        "code": "DZ"
+    },
+    {
+        "name": "Andorra",
+        "dial_code": "+376",
+        "code": "AD"
+    },
+    {
+        "name": "Angola",
+        "dial_code": "+244",
+        "code": "AO"
+    },
+    {
+        "name": "India",
+        "dial_code": "+91",
+        "code": "IN"
+    },
+    {
+        "name": "United Kingdom",
+        "dial_code": "+44",
+        "code": "GB"
+    },
+    {
+        "name": "United States",
+        "dial_code": "+1",
+        "code": "US"
+    }
+]
