@@ -73,12 +73,12 @@ closeBtn.addEventListener("click", () => {
 
 // Testimonal script
 const track = document.querySelector(".slider-track");
-const cards = document.querySelectorAll(".card");
+let cards = document.querySelectorAll(".cards");
 
 const prevBtn = document.getElementById("prev");
 const nextBtn = document.getElementById("next");
 
-let index = 0;
+let index = 1;
 let cardWidth = 100;
 
 // Clone first and last cards
@@ -88,9 +88,8 @@ const lastClone = cards[cards.length - 1].cloneNode(true);
 track.appendChild(firstClone);
 track.prepend(lastClone);
 
-const allCards = document.querySelectorAll(".card");
+cards = document.querySelectorAll(".cards");
 
-index = 1;
 
 track.style.transform = `translateX(-${index * cardWidth}%)`;
 
@@ -104,23 +103,25 @@ function moveSlide() {
 
 function nextSlide() {
 
-    index++;
+    if (index >= cards.length - 1) return;
 
+    index++;
     moveSlide();
 
 }
 
 function prevSlide() {
 
-    index--;
+    if (index <= 0) return;
 
+    index--;
     moveSlide();
 
 }
 
 track.addEventListener("transitionend", () => {
 
-    if (allCards[index].isSameNode(firstClone)) {
+    if (cards[index] === firstClone) {
 
         track.style.transition = "none";
 
@@ -130,7 +131,7 @@ track.addEventListener("transitionend", () => {
 
     }
 
-    if (allCards[index].isSameNode(lastClone)) {
+    if (cards[index] === lastClone) {
 
         track.style.transition = "none";
 

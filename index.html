@@ -11,7 +11,7 @@
       <nav class="navbar">
         <div class="logo">
           <img src="assets/logo.png" alt="" />
-          <h2>Bubble Consulting</h2>
+          <h2>Bubble Consult</h2>
         </div>
         <ul class="nav-links">
           <li><a href="#Projects">Projects</a></li>
@@ -134,11 +134,11 @@
             <select id="country-code">
               <option>select country</option>
             </select>
-            <input type="tel" id="phone" placeholder="Phone" />
+            <input type="tel" id="phone" placeholder="Enter Phone"pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Format: 123-456-7890" required/>
           </div>
           <div class="form-row">
             <label for="email" class="label-box">&#9993;Email</label>
-            <input type="email" id="email" placeholder="Email" />
+            <input type="email" id="email" placeholder="Enter Email" />
           </div>
           <div class="message-row">
             <label for="name">Write Us a Message</label>
@@ -160,9 +160,29 @@
     <section id="Team">
       <h2>The Bubble Team</h2>
       <div class="team-container">
-        <img src="assets/team1.png" alt=" " />
-        <img src="assets/team2.png" alt=" " />
-        <img src="assets/team3.png" alt=" " />
+        <div class="team-card">
+            <img src="assets/team1.png" alt="Team Member">
+            <div class="team-info">
+                <h3>John Anderson</h3>
+                <p>Creative Director</p>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <img src="assets/team2.png" alt="Team Member">
+            <div class="team-info">
+                <h3>Emily Carter</h3>
+                <p>UI/UX Designer</p>
+            </div>
+        </div>
+
+        <div class="team-card">
+            <img src="assets/team3.png" alt="Team Member">
+            <div class="team-info">
+                <h3>Michael Brown</h3>
+                <p>Frontend Developer</p>
+            </div>
+        </div>
       </div>
     </section>
     <section id="testimonal">
@@ -174,19 +194,19 @@
         <button id="prev">&#10094;</button>
         <div class="slider">
           <div class="slider-track">
-            <div class="card">
+            <div class="cards">
               <p>"The Creative Bubble transformed our ideas into a beautiful website.Their professionalism and creativity exceeded our expectations."></p>
               <h3>— John Smith</h3>
             </div>
-            <div class="card">
+            <div class="cards">
               <p>"Excellent support and outstanding design quality.The team delivered everything on time and with great attention to detail."</p>
               <h3>— Sarah Johnson</h3>
             </div>
-            <div class="card">
+            <div class="cards">
               <p>"Our business grew significantly after launching the new website.Highly recommended for anyone looking for professional web development."</p>
               <h3>— Michael Brown</h3>
             </div>
-            <div class="card">
+            <div class="cards">
               <p>"The entire experience was smooth from start to finish.Amazing communication and excellent customer service."</p>
               <h3>— Emily Davis</h3>
             </div>
